@@ -7,8 +7,8 @@ local function color(name, key)
 end
 
 local function check()
-  vim.cmd.colorscheme("xuantong")
-  assert(vim.g.colors_name == "xuantong")
+  vim.cmd.colorscheme("xixuegui")
+  assert(vim.g.colors_name == "xixuegui")
   assert(color("Normal", "bg") == "#282a36")
   assert(color("Comment", "fg") == "#6272a4")
   assert(color("@comment", "fg") == "#6272a4")
@@ -34,7 +34,7 @@ local function check()
   assert(color("@function.call.python", "fg") == "#bd93f9")
 
   vim.cmd.colorscheme("default")
-  vim.cmd.colorscheme("xuantong")
+  vim.cmd.colorscheme("xixuegui")
   assert(color("Comment", "fg") == "#6272a4")
   assert(color("LineNr", "fg") == "#6272a4")
   assert(color("CursorLineNr", "fg") == "#bd93f9")
@@ -48,4 +48,4 @@ if not ok then
   vim.cmd("cquit 1")
 end
 
-print("xuantong smoke test passed")
+print("xixuegui smoke test passed")
