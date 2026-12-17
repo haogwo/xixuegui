@@ -123,7 +123,9 @@ local function check()
     ["@lsp.type.class.swift"] = "#87ffaf",
   })
 
-  assert(hl("@function.builtin").italic == true)
+  assert(hl("@function.builtin").italic == nil)
+  assert(hl("@type.builtin").italic == nil)
+  assert(hl("@variable.builtin").italic == nil)
   assert(hl("@keyword").bold == true)
   assert(hl("@type").bold == true)
   assert(hl("@operator").bold == true)
