@@ -1,8 +1,9 @@
--- Values from the supplied Dracula terminal theme.
+-- Values from the supplied Dracula terminal theme, plus canonical Dracula orange.
 return {
   background = "#282a36",
   foreground = "#f8f8f2",
   cursor_background = "#45475a",
+  orange = "#ffb86c",
   ansi = {
     "#21222c", -- 0: black
     "#ff5555", -- 1: red

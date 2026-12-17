@@ -2,7 +2,8 @@
 
 A true-color Neovim theme based on Dracula, with some personal tweaks. It
 renders Vim's default highlighting with the supplied Dracula terminal palette,
-then adds more distinct Tree-sitter colors for Python.
+then applies shared semantic roles to Vim syntax, Tree-sitter captures and LSP
+semantic tokens.
 
 Requires Neovim 0.12 or newer. The theme has no runtime plugin dependencies.
 Tree-sitter parsers and queries are installed separately by the user.
@@ -16,12 +17,13 @@ vim.o.termguicolors = true
 vim.cmd.colorscheme("xixuegui")
 ```
 
-The palette lives in `lua/xixuegui/palette.lua`. Shared colors and the
-conversion from terminal color numbers live in `highlights.lua`. Language
-overrides live in `languages/<language>.lua` and are listed in
-`languages/init.lua`. A new language only needs a module when the shared
-highlight groups do not provide enough distinction. Parser installation and
-Tree-sitter activation remain in the user's Neovim configuration.
+The palette lives in `lua/xixuegui/palette.lua`. Shared role definitions live
+in `roles.lua`; `highlights.lua` maps those roles onto Vim syntax, Tree-sitter
+captures and LSP semantic token groups. Language overrides live in
+`languages/<language>.lua` and are listed in `languages/init.lua`. A language
+only needs a module when the shared roles do not provide enough distinction.
+Parser installation, LSP setup and Tree-sitter activation remain in the user's
+Neovim configuration.
 
 Run the standalone smoke test from this directory with:
 

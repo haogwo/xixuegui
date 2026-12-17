@@ -58,11 +58,15 @@ function M.apply(palette)
   vim.api.nvim_set_hl(0, "PmenuThumb", { bg = selected_bg })
   vim.api.nvim_set_hl(0, "LspSignatureActiveParameter", { fg = palette.foreground, bg = selected_bg, bold = true })
 
-  -- Keep comments and line numbers readable without competing with code.
-  for _, group in ipairs({ "Comment", "@comment", "LineNr", "LineNrAbove", "LineNrBelow" }) do
+  -- Keep line numbers readable without competing with code.
+  for _, group in ipairs({ "LineNr", "LineNrAbove", "LineNrBelow" }) do
     vim.api.nvim_set_hl(0, group, { fg = palette.ansi[9], ctermfg = 8, update = true })
   end
   vim.api.nvim_set_hl(0, "CursorLineNr", { fg = palette.ansi[5], ctermfg = 4, update = true })
+
+  for group, spec in pairs(require("xixuegui.roles").groups(palette)) do
+    vim.api.nvim_set_hl(0, group, spec)
+  end
 
   for _, language in ipairs(require("xixuegui.languages")) do
     for group, fg in pairs(require("xixuegui.languages." .. language).groups(palette)) do
