@@ -1,1 +1,1 @@
-require("xuantong").load()
+require("xixuegui").load()

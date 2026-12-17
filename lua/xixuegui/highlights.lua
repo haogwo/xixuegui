@@ -64,8 +64,8 @@ function M.apply(palette)
   end
   vim.api.nvim_set_hl(0, "CursorLineNr", { fg = palette.ansi[5], ctermfg = 4, update = true })
 
-  for _, language in ipairs(require("xuantong.languages")) do
-    for group, fg in pairs(require("xuantong.languages." .. language).groups(palette)) do
+  for _, language in ipairs(require("xixuegui.languages")) do
+    for group, fg in pairs(require("xixuegui.languages." .. language).groups(palette)) do
       vim.api.nvim_set_hl(0, group, { fg = fg })
     end
   end
