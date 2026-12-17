@@ -1,9 +1,13 @@
--- Values from the supplied Dracula terminal theme, plus canonical Dracula orange.
+-- Values from the supplied Dracula terminal theme, plus original xixuegui neon accents.
 return {
   background = "#282a36",
   foreground = "#f8f8f2",
   cursor_background = "#45475a",
-  orange = "#ffb86c",
+  neon = {
+    sky = "#5fd7ff",
+    mint = "#87ffaf",
+    rose = "#ffd7d7",
+  },
   ansi = {
     "#21222c", -- 0: black
     "#ff5555", -- 1: red
