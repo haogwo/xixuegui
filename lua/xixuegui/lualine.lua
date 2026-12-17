@@ -11,12 +11,12 @@ local function mode_colors(accent)
 end
 
 M.theme = {
-  normal = mode_colors(palette.neon.sky),
-  insert = mode_colors(palette.neon.mint),
+  normal = mode_colors(palette.neon.mint),
+  insert = mode_colors(palette.neon.sky),
   visual = mode_colors(palette.ansi[14]),
   replace = mode_colors(palette.ansi[10]),
   command = mode_colors(palette.ansi[12]),
-  terminal = mode_colors(palette.neon.sky),
+  terminal = mode_colors(palette.neon.mint),
   inactive = {
     a = { fg = palette.ansi[9], bg = palette.cursor_background },
     b = { fg = palette.ansi[9], bg = palette.cursor_background },

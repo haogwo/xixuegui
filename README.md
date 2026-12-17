@@ -63,14 +63,14 @@ at startup.
 
 | Mode | Accent |
 | --- | --- |
-| Normal / Terminal | `#5fd7ff` |
-| Insert | `#87ffaf` |
+| Normal / Terminal | `#87ffaf` |
+| Insert | `#5fd7ff` |
 | Visual | `#ff92df` |
 | Replace | `#ff6e6e` |
 | Command | `#ffffa5` |
 
-The mode accents use the theme's neon roles: sky cyan for normal and terminal,
-mint green for insert, neon pink for visual, coral red for replace, and neon
+The mode accents use the theme's neon roles: mint green for normal and terminal,
+sky cyan for insert, neon pink for visual, coral red for replace, and neon
 yellow for command. Each mode uses the dark background as text color for the
 bold `a` segment, `#45475a` and `#282a36` surfaces for `b` and `c`, and muted
 `#6272a4` text for inactive windows. Diff colors use mint, neon yellow, and coral
